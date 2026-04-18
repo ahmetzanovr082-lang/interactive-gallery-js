@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Интерактивная Галерея</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div id="image">
+        Наведите курсор на изображение ниже, чтобы отобразить его здесь
+    </div>
+
+    <div class="preview-list">
+        <img class="preview" 
+             src="https://picsum.photos/id/10/800/600" 
+             alt="Морской берег на закате" 
+             onmouseover="upDate(this)" 
+             onmouseleave="unDo()">
+
+        <img class="preview" 
+             src="https://picsum.photos/id/20/800/600" 
+             alt="Тропические листья" 
+             onmouseover="upDate(this)" 
+             onmouseleave="unDo()">
+
+        <img class="preview" 
+             src="https://picsum.photos/id/30/800/600" 
+             alt="Кружка кофе на столе" 
+             onmouseover="upDate(this)" 
+             onmouseleave="unDo()">
+
+        <img class="preview" 
+             src="https://picsum.photos/id/40/800/600" 
+             alt="Вид на горы" 
+             onmouseover="upDate(this)" 
+             onmouseleave="unDo()">
+
+        <img class="preview" 
+             src="https://picsum.photos/id/50/800/600" 
+             alt="Старый город" 
+             onmouseover="upDate(this)" 
+             onmouseleave="unDo()">
+
+        <img class="preview" 
+             src="https://picsum.photos/id/60/800/600" 
+             alt="Ноутбук и код" 
+             onmouseover="upDate(this)" 
+             onmouseleave="unDo()">
+    </div>
+
+</body>
+</html>
